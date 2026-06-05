@@ -1,0 +1,23 @@
+import turtle
+
+t = turtle.Turtle()
+t.shape("circle")
+
+s = turtle.textinput("", "왼쪽 하단 모서리 좌표 x, y : ")
+x1, y1 = map(int, s.split())
+
+s = turtle.textinput("", "오른쪽 상단 모서리 좌표 x, y : ")
+x2, y2 = map(int, s.split())
+
+s = turtle.textinput("", "점의 좌표 x, y : ")
+x, y = map(int, s.split())
+
+t.penup()
+t.goto(x, y)
+
+if x1 < x < x2 and y1 < y < y2:
+    t.write("점은 사각형의 내부에 있습니다.")
+else:
+    t.write("점은 사각형의 외부에 있습니다.")
+
+turtle.done()

@@ -1,0 +1,6 @@
+card = input("카드 종류를 입력하시오: ")
+
+if card == "청소년":
+    print("청소년입니다.")
+else:
+    print("승인되었습니다.")

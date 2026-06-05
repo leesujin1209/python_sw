@@ -1,0 +1,7 @@
+alphabet = input("알파벳을 입력하시오 : ")
+
+if alphabet == 'a' or alphabet == 'e' or alphabet == 'i' or alphabet == 'o' or alphabet == 'u':
+    print(alphabet, "(은)는 모음입니다.")
+
+else:
+    print(alphabet, "(은)는 자음입니다.")

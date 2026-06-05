@@ -1,0 +1,35 @@
+import turtle
+
+t = turtle.Turtle()
+t.shape("turtle")
+
+t.penup()
+
+t.goto(100, 0)
+t.write("x가 y보다 크다.")
+
+t.goto(-100, 0)
+t.write("y가 x보다 크다.")
+
+t.goto(0, 100)
+t.write("두 수는 같다.")
+
+t.goto(0, 0)
+t.pendown()
+
+s1 = turtle.textinput("", "첫 번째 숫자를 입력하시오 : ")
+s2 = turtle.textinput("", "두 번째 숫자를 입력하시오 : ")
+
+x = int(s1)
+y = int(s2)
+
+if x > y:
+    t.goto(100, 0)
+
+if y > x:
+    t.goto(-100, 0)
+
+if x == y:
+    t.goto(0, 100)
+
+turtle.done()
